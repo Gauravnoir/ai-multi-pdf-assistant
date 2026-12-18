@@ -1,3 +1,7 @@
+## 📸 Application Preview
+
+![AI Multi-PDF Assistant](screenshots/Screenshot%202026-12-18%20170315.png)
+
 # AI Multi-PDF Assistant
 
 An AI-powered application that allows users to upload multiple PDF documents and ask questions about their content using Retrieval-Augmented Generation (RAG).
